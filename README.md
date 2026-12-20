@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/7488596607/Problems/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
 ## Backtracking
 |  |
 | ------- |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/7488596607/Problems/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/7488596607/Problems/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
 | [0896-monotonic-array](https://github.com/7488596607/Problems/tree/master/0896-monotonic-array) |
 | [1470-shuffle-the-array](https://github.com/7488596607/Problems/tree/master/1470-shuffle-the-array) |
 ## Two Pointers
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/7488596607/Problems/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/7488596607/Problems/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
 ## Sorting
 |  |
 | ------- |
@@ -45,4 +48,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/7488596607/Problems/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
