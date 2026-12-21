@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/7488596607/Problems/tree/master/0022-generate-parentheses) |
+| [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
 | [0896-monotonic-array](https://github.com/7488596607/Problems/tree/master/0896-monotonic-array) |
 | [1470-shuffle-the-array](https://github.com/7488596607/Problems/tree/master/1470-shuffle-the-array) |
+| [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 ## Two Pointers
 |  |
 | ------- |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/7488596607/Problems/tree/master/0018-4sum) |
+| [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 ## Math
 |  |
 | ------- |
@@ -56,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
+## Hash Table
+|  |
+| ------- |
+| [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 <!---LeetCode Topics End-->
