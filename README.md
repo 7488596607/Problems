@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/7488596607/Problems/tree/master/0022-generate-parentheses) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/7488596607/Problems/tree/master/0018-4sum) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -63,4 +65,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
