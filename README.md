@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/7488596607/Problems/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/7488596607/Problems/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/7488596607/Problems/tree/master/0088-merge-sorted-array) |
 | [0896-monotonic-array](https://github.com/7488596607/Problems/tree/master/0896-monotonic-array) |
 | [1470-shuffle-the-array](https://github.com/7488596607/Problems/tree/master/1470-shuffle-the-array) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
@@ -35,10 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/7488596607/Problems/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/7488596607/Problems/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/7488596607/Problems/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0018-4sum](https://github.com/7488596607/Problems/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/7488596607/Problems/tree/master/0088-merge-sorted-array) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
