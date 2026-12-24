@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/7488596607/Problems/tree/master/0022-generate-parentheses) |
+| [0058-length-of-last-word](https://github.com/7488596607/Problems/tree/master/0058-length-of-last-word) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
