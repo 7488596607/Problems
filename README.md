@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/7488596607/Problems/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/7488596607/Problems/tree/master/0088-merge-sorted-array) |
 | [0896-monotonic-array](https://github.com/7488596607/Problems/tree/master/0896-monotonic-array) |
+| [0932-beautiful-array](https://github.com/7488596607/Problems/tree/master/0932-beautiful-array) |
 | [1470-shuffle-the-array](https://github.com/7488596607/Problems/tree/master/1470-shuffle-the-array) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 ## Two Pointers
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/7488596607/Problems/tree/master/0069-sqrtx) |
+| [0932-beautiful-array](https://github.com/7488596607/Problems/tree/master/0932-beautiful-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -78,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0932-beautiful-array](https://github.com/7488596607/Problems/tree/master/0932-beautiful-array) |
 <!---LeetCode Topics End-->
