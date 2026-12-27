@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0896-monotonic-array](https://github.com/7488596607/Problems/tree/master/0896-monotonic-array) |
 | [0932-beautiful-array](https://github.com/7488596607/Problems/tree/master/0932-beautiful-array) |
 | [1470-shuffle-the-array](https://github.com/7488596607/Problems/tree/master/1470-shuffle-the-array) |
+| [1480-running-sum-of-1d-array](https://github.com/7488596607/Problems/tree/master/1480-running-sum-of-1d-array) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 ## Two Pointers
 |  |
@@ -84,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0932-beautiful-array](https://github.com/7488596607/Problems/tree/master/0932-beautiful-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/7488596607/Problems/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
