@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/7488596607/Problems/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/7488596607/Problems/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/7488596607/Problems/tree/master/0412-fizz-buzz) |
 | [0932-beautiful-array](https://github.com/7488596607/Problems/tree/master/0932-beautiful-array) |
 ## Binary Search
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/7488596607/Problems/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/7488596607/Problems/tree/master/0412-fizz-buzz) |
 ## String Matching
 |  |
@@ -113,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/7488596607/Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/7488596607/Problems/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
