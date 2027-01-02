@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/7488596607/Problems/tree/master/0058-length-of-last-word) |
 | [0412-fizz-buzz](https://github.com/7488596607/Problems/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/7488596607/Problems/tree/master/0415-add-strings) |
+| [0796-rotate-string](https://github.com/7488596607/Problems/tree/master/0796-rotate-string) |
 | [2418-sort-the-people](https://github.com/7488596607/Problems/tree/master/2418-sort-the-people) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7488596607/Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/7488596607/Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/7488596607/Problems/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
